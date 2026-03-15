@@ -1,0 +1,59 @@
+body{
+    background-color: grey;
+}
+.upperside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   border: 2px solid black;
+   background-color: black;
+   color: white;
+}
+.About{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.Projects{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.projectscards{
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+    justify-content: space-between; 
+}
+.projectone{
+    border-radius: 10px;
+    height: 130px;
+    background-color: white;
+}
+.projecttwo{
+    border-radius: 10px;
+    height: 130px;
+     background-color: white;
+}
+.projectthree{
+    border-radius: 10px;
+     background-color: white;
+}
+.Contact{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+input{
+    width: 50%;
+    border-radius: 10px;
+    color: black;
+    font-size: medium;
+}
+button{
+    background-color: black;
+    color: white;
+}
+
